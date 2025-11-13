@@ -1,0 +1,13 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="input_on_sound" id="~Ptm{tu6$3|zR%1fk^RL" x="0" y="0"><field name="sound">DetectedSound.Loud</field><statement name="HANDLER"><block type="device_show_number" id="Ib~MoI=bZ|s@SBn^y[C~"><value name="number"><shadow type="math_number" id="}*jC`tbNbvy}~4SQbY2x"><field name="NUM">1</field></shadow></value><next><block type="device_show_number" id="k?i_Fn[8N3N2krv4jhyn"><value name="number"><shadow type="math_number" id="+um_EeG*XJUm_ctH;gcm"><field name="NUM">2</field></shadow></value><next><block type="device_show_number" id="c{KS^7yosyPvY9(2b[Q8"><value name="number"><shadow type="math_number" id="|LI:]Hm3ODQ,1Q%{IJ46"><field name="NUM">3</field></shadow></value><next><block type="device_clear_display" id="yss?^Iq=9rVH|%Ot;%x4"><next><block type="device_show_leds" id="NfSxUZRDXU#2:n-/zpB!"><field name="LEDS">`
+        . # . # . 
+        # # # # # 
+        # # # # # 
+        . # # # . 
+        . . # . .
+        `</field></block></next></block></next></block></next></block></next></block></statement></block><block type="device_button_event" id="Kc4p,wYyl*jTZ#Qa?,0n" x="-31" y="516"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_leds" id="^wKe`+P$Z.xw2m[QO}Mk"><field name="LEDS">`
+        # . # . # 
+        . # . # . 
+        # . # . # 
+        . # . # . 
+        # . # . #
+        `</field></block></statement></block><block type="device_button_event" id=".ZW[[wG*E:O`TK[S)$Eq" x="304" y="592"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="basic_show_arrow" id="e;*,;?Ozz0Z+6hp~IVlN"><value name="i"><shadow type="device_arrow" id=".VGVG~?PBXj,XR^aWgH6"><field name="arrow">ArrowNames.West</field></shadow></value></block></statement></block></xml>
